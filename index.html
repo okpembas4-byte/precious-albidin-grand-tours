@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRECIOUS ALBIDIN Grand Tours</title>
+<style>
+    :root{
+        --primary:#d62828;
+        --secondary:#f77f00;
+        --light:#fff5e6;
+        --dark:#222;
+    }
+
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:var(--light);
+        color:var(--dark);
+        line-height:1.6;
+    }
+
+    header{
+        background:linear-gradient(135deg,var(--primary),var(--secondary));
+        color:white;
+        padding:20px;
+    }
+
+    .nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        flex-wrap:wrap;
+    }
+
+    .logo{
+        display:flex;
+        align-items:center;
+        gap:12px;
+    }
+
+    .logo-icon{
+        width:50px;
+        height:50px;
+        border-radius:50%;
+        background:white;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        color:var(--primary);
+        font-weight:bold;
+        font-size:22px;
+    }
+
+    .logo-text{
+        font-size:20px;
+        font-weight:bold;
+    }
+
+    .contact{
+        font-size:14px;
+        text-align:right;
+    }
+
+    .hero{
+        padding:60px 20px;
+        text-align:center;
+        background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+        url('https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=1600&q=60') center/cover;
+        color:white;
+    }
+
+    .hero h1{
+        font-size:38px;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        font-size:18px;
+        max-width:700px;
+        margin:auto;
+    }
+
+    .section-title{
+        text-align:center;
+        margin:50px 0 25px;
+        font-size:28px;
+        color:var(--primary);
+    }
+
+    .cities{
+        width:95%;
+        max-width:1200px;
+        margin:auto;
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+        gap:20px;
+        padding-bottom:60px;
+    }
+
+    .card{
+        background:white;
+        border-radius:12px;
+        overflow:hidden;
+        box-shadow:0 4px 12px rgba(0,0,0,0.08);
+        transition:transform 0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-6px);
+    }
+
+    .card img{
+        width:100%;
+        height:200px;
+        object-fit:cover;
+    }
+
+    .card-content{
+        padding:15px;
+    }
+
+    .card-content h3{
+        color:var(--secondary);
+        margin-bottom:8px;
+    }
+
+    footer{
+        background:var(--primary);
+        color:white;
+        text-align:center;
+        padding:25px 15px;
+    }
+
+    footer p{
+        margin:6px 0;
+        font-size:14px;
+    }
+
+    @media(max-width:600px){
+        .logo-text{font-size:16px}
+        .hero h1{font-size:26px}
+        .hero p{font-size:15px}
+        .contact{text-align:left;margin-top:10px}
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <div class="logo">
+            <div class="logo-icon">PA</div>
+            <div class="logo-text">PRECIOUS ALBIDIN Grand Tours</div>
+        </div>
+        <div class="contact">
+            <div>📞 +905348347581 | +905079851260</div>
+            <div>✉️ okpembas4@gmail.com</div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <h1>Explore Beautiful Cities in Turkey</h1>
+    <p>Enjoy unforgettable travel experiences across Turkey with comfortable transport, professional guides, and affordable tour packages.</p>
+</section>
+
+<h2 class="section-title">Popular Tour Destinations</h2>
+
+<section class="cities">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=60" alt="Istanbul">
+        <div class="card-content">
+            <h3>Istanbul</h3>
+            <p>Discover historic mosques, Bosphorus cruises, grand bazaars, and vibrant city life where Europe meets Asia.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1582633184489-6d9f6b0b8f58?auto=format&fit=crop&w=800&q=60" alt="Cappadocia">
+        <div class="card-content">
+            <h3>Cappadocia</h3>
+            <p>Experience magical hot air balloons, fairy chimneys, underground cities, and breathtaking valleys.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1590674899484-d5640e8548f7?auto=format&fit=crop&w=800&q=60" alt="Antalya">
+        <div class="card-content">
+            <h3>Antalya</h3>
+            <p>Relax on stunning Mediterranean beaches and explore waterfalls, resorts, and exciting boat tours.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1603569283847-aa295f0d016a?auto=format&fit=crop&w=800&q=60" alt="Pamukkale">
+        <div class="card-content">
+            <h3>Pamukkale</h3>
+            <p>Walk on spectacular white travertine terraces and visit the ancient Roman spa city of Hierapolis.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1578898887932-dce23a595ad4?auto=format&fit=crop&w=800&q=60" alt="Bodrum">
+        <div class="card-content">
+            <h3>Bodrum</h3>
+            <p>Enjoy luxury resorts, beach nightlife, crystal-clear waters, and rich historical landmarks.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1558980664-10ea9f3b53f8?auto=format&fit=crop&w=800&q=60" alt="Trabzon">
+        <div class="card-content">
+            <h3>Trabzon</h3>
+            <p>Explore lush green mountains, serene lakes, and the breathtaking Sumela Monastery in the Black Sea region.</p>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <h3>PRECIOUS ALBIDIN Grand Tours</h3>
+    <p>Your trusted travel partner in Turkey</p>
+    <p>📞 +905348347581 | +905079851260</p>
+    <p>✉️ okpembas4@gmail.com</p>
+</footer>
+
+</body>
+</html>
